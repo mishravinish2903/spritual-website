@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shanti Space – Breathe, Sit, Be Still</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">Shanti Space</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="index.html" class="on">Home</a>
+      <a href="spirituality.html">Spirituality</a>
+      <a href="practices.html">Practices</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="orb-wrap">
+      <div class="orb" id="orb"></div>
+      <p class="orb-text" id="orbText">Press start</p>
+    </div>
+    <div class="hero-copy">
+      <h1>Come back to your breath.</h1>
+      <p>A quiet place for meditation, reflection and the oldest question there is: who am I beneath the noise?</p>
+      <button class="btn" id="breathBtn">Start breathing</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Where would you like to go?</h2>
+    <div class="grid">
+      <a class="card" href="spirituality.html"><h3>Understand</h3><p>What spirituality is, the paths people have walked for thousands of years, and the questions worth asking.</p></a>
+      <a class="card" href="practices.html"><h3>Practice</h3><p>A meditation timer, a mantra guide and simple daily habits you can start tonight.</p></a>
+      <a class="card" href="contact.html"><h3>Connect</h3><p>Ask a question or receive one short reflection every Sunday.</p></a>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <h2>Today's reflection</h2>
+    <blockquote><p id="quoteText"></p><footer id="quoteAuthor"></footer></blockquote>
+    <button class="btn ghost" id="newQuote">Show another</button>
+  </section>
+
+  <footer class="footer"><p>Shanti Space &copy; <span id="year"></span>. Be gentle with yourself.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spirituality – Shanti Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">Shanti Space</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="spirituality.html" class="on">Spirituality</a>
+      <a href="practices.html">Practices</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <h1>What is spirituality?</h1>
+    <p>Not a belief you must hold, but a way of paying attention to your own life.</p>
+  </section>
+
+  <section class="section prose">
+    <h2>An inner life</h2>
+    <p>Spirituality is the search for meaning, connection and peace beyond the surface of daily events. For some it lives inside a religion. For others it is found in nature, in silence, in service, or in a quiet walk. What these have in common is turning inward and asking what truly matters.</p>
+    <p>It differs from ordinary self-improvement. Self-improvement asks how you can become better. Spirituality often asks who is doing the improving, and whether you are already more whole than your worries suggest.</p>
+  </section>
+
+  <section class="section tint">
+    <h2>Four classic paths</h2>
+    <p class="lead">The Indian yoga tradition describes four temperaments and four roads. Most people blend them.</p>
+    <div class="grid">
+      <article class="card"><h3>Dhyana: stillness</h3><p>Meditation and breath work. You observe the mind until it settles, like mud sinking in a glass of water.</p></article>
+      <article class="card"><h3>Bhakti: devotion</h3><p>Love directed toward God, a teacher, or life itself. Prayer, chanting and song open the heart.</p></article>
+      <article class="card"><h3>Jnana: wisdom</h3><p>Inquiry and study. You question your assumptions and look closely at who is thinking your thoughts.</p></article>
+      <article class="card"><h3>Karma: service</h3><p>Acting without clinging to results. Helping others becomes a way to loosen the grip of the self.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Five inner qualities</h2>
+    <div class="grid">
+      <div><h3>Presence</h3><p>Being fully where you are, instead of rehearsing the future or replaying the past.</p></div>
+      <div><h3>Compassion</h3><p>Meeting suffering, yours and others', with warmth rather than judgment.</p></div>
+      <div><h3>Gratitude</h3><p>Noticing what is already given. It shifts attention from lack to enough.</p></div>
+      <div><h3>Humility</h3><p>Accepting that life is larger than your understanding of it.</p></div>
+      <div><h3>Equanimity</h3><p>Staying steady through praise and blame, gain and loss.</p></div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details><summary>Do I need to be religious?</summary><p>No. Many people practice without any religion, and many religious people practice within their own tradition. Both are valid.</p></details>
+      <details><summary>Is meditation the same as relaxing?</summary><p>Relaxation can be a result, but the aim is awareness. Some sessions feel restless, and that is part of learning.</p></details>
+      <details><summary>How long until I notice a change?</summary><p>Many people notice calmer moments within a few weeks of daily practice. Short and regular beats long and rare.</p></details>
+      <details><summary>What if my mind never stops?</summary><p>That is normal. The practice is not to empty the mind but to notice wandering and gently return.</p></details>
+    </div>
+    <p style="margin-top:2rem"><a class="btn" href="practices.html">Begin practicing</a></p>
+  </section>
+
+  <footer class="footer"><p>Shanti Space &copy; <span id="year"></span>. Be gentle with yourself.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practices – Shanti Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">Shanti Space</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="spirituality.html">Spirituality</a>
+      <a href="practices.html" class="on">Practices</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <h1>Practices</h1>
+    <p>Start small. Five minutes done daily is worth more than an hour done once.</p>
+  </section>
+
+  <section class="section dark" id="timer">
+    <h2>Meditation timer</h2>
+    <p class="sub">Sit comfortably, close your eyes, follow your breath. A soft bell marks the end.</p>
+    <div class="durations" id="durations">
+      <button data-min="5" class="chip active">5 min</button>
+      <button data-min="10" class="chip">10 min</button>
+      <button data-min="20" class="chip">20 min</button>
+    </div>
+    <div class="clock" id="clock">05:00</div>
+    <div class="actions">
+      <button class="btn" id="timerStart">Begin</button>
+      <button class="btn ghost" id="timerReset">Reset</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Simple guides</h2>
+    <div class="grid">
+      <article class="card"><h3>Breath counting</h3><p>Breathe naturally. Count each exhale from one to ten, then start over. If you lose count, begin again at one without criticism.</p></article>
+      <article class="card"><h3>Mantra</h3><p>Silently repeat <em>So</em> on the inhale and <em>Hum</em> on the exhale, or use <em>Om Shanti</em>. Let the sound fade into silence at the end.</p></article>
+      <article class="card"><h3>Body scan</h3><p>Move attention slowly from your feet to the crown of your head. Notice sensations without trying to change them.</p></article>
+      <article class="card"><h3>Gratitude journal</h3><p>Each night write three good things from your day and why they happened. Keep it to a few lines.</p></article>
+      <article class="card"><h3>Mindful walking</h3><p>Walk slowly for ten minutes. Feel each heel and toe touch the ground. When your mind drifts, return to the feet.</p></article>
+      <article class="card"><h3>Loving-kindness</h3><p>Silently say: may I be well, may I be at peace. Then repeat for someone you love, a stranger, and someone difficult.</p></article>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <h2>A gentle daily rhythm</h2>
+    <ul class="rhythm">
+      <li><strong>Morning:</strong> 5 minutes of breath counting before checking your phone.</li>
+      <li><strong>Midday:</strong> three slow breaths before a meal or meeting.</li>
+      <li><strong>Evening:</strong> write three gratitudes, then switch off screens.</li>
+    </ul>
+  </section>
+
+  <footer class="footer"><p>Shanti Space &copy; <span id="year"></span>. Be gentle with yourself.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Shanti Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">Shanti Space</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="spirituality.html">Spirituality</a>
+      <a href="practices.html">Practices</a>
+      <a href="contact.html" class="on">Contact</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <h1>Get in touch</h1>
+    <p>Ask a question, share your experience, or join the Sunday reflection.</p>
+  </section>
+
+  <section class="section">
+    <form id="contactForm" novalidate>
+      <label for="name">Your name</label>
+      <input id="name" type="text" required>
+      <label for="email">Email address</label>
+      <input id="email" type="email" placeholder="you@example.com" required>
+      <label for="topic">I would like to</label>
+      <select id="topic">
+        <option>Ask a question</option>
+        <option>Receive the weekly reflection</option>
+        <option>Share feedback</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" rows="5"></textarea>
+      <button class="btn" type="submit">Send</button>
+      <p class="msg" id="formMsg" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="footer"><p>Shanti Space &copy; <span id="year"></span>. Be gentle with yourself.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
